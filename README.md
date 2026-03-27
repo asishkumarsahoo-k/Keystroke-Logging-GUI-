@@ -1,0 +1,1 @@
+The Keystroke Logging GUI application is a custom-engineered monitoring tool designed to bridge the gap between low-level system hooks and high-level user interaction. At its core, the software functions as an asynchronous event listener, meaning it runs independently of the main user interface to ensure that no input data is missed while the window is active or minimized.
